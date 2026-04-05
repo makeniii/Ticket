@@ -6,12 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6F1349362F8256D7008CABCD /* SwiftSoup in Frameworks */ = {isa = PBXBuildFile; productRef = 6F1349352F8256D7008CABCD /* SwiftSoup */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		6F1349072F825619008CABCD /* Ticket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ticket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F1349072F825619008CABCD /* Ticket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = Ticket.app; path = "/Users/adamrabiya/XCode/Ticket/build/Debug-iphoneos/Ticket.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		6F1349092F825619008CABCD /* Ticket */ = {
+		6F1349232F8256A0008CABCD /* Ticket */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Ticket;
 			sourceTree = "<group>";
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6F1349362F8256D7008CABCD /* SwiftSoup in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,17 +37,8 @@
 		6F1348FE2F825619008CABCD = {
 			isa = PBXGroup;
 			children = (
-				6F1349092F825619008CABCD /* Ticket */,
-				6F1349082F825619008CABCD /* Products */,
+				6F1349232F8256A0008CABCD /* Ticket */,
 			);
-			sourceTree = "<group>";
-		};
-		6F1349082F825619008CABCD /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				6F1349072F825619008CABCD /* Ticket.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -61,10 +57,11 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				6F1349092F825619008CABCD /* Ticket */,
+				6F1349232F8256A0008CABCD /* Ticket */,
 			);
 			name = Ticket;
 			packageProductDependencies = (
+				6F1349352F8256D7008CABCD /* SwiftSoup */,
 			);
 			productName = Ticket;
 			productReference = 6F1349072F825619008CABCD /* Ticket.app */;
@@ -94,8 +91,11 @@
 			);
 			mainGroup = 6F1348FE2F825619008CABCD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6F1349342F8256D7008CABCD /* XCRemoteSwiftPackageReference "SwiftSoup" */,
+			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 6F1349082F825619008CABCD /* Products */;
+			productRefGroup = 6F1348FE2F825619008CABCD;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -328,6 +328,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6F1349342F8256D7008CABCD /* XCRemoteSwiftPackageReference "SwiftSoup" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/scinfu/SwiftSoup";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.13.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6F1349352F8256D7008CABCD /* SwiftSoup */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6F1349342F8256D7008CABCD /* XCRemoteSwiftPackageReference "SwiftSoup" */;
+			productName = SwiftSoup;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6F1348FF2F825619008CABCD /* Project object */;
 }
