@@ -20,6 +20,11 @@
 			path = Ticket;
 			sourceTree = "<group>";
 		};
+		6F1349752F82E1DF008CABCD /* PowerballHTML */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PowerballHTML;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -37,8 +42,17 @@
 		6F1348FE2F825619008CABCD = {
 			isa = PBXGroup;
 			children = (
+				6F13496E2F82E1D5008CABCD /* Resources */,
 				6F1349232F8256A0008CABCD /* Ticket */,
 			);
+			sourceTree = "<group>";
+		};
+		6F13496E2F82E1D5008CABCD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6F1349752F82E1DF008CABCD /* PowerballHTML */,
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -58,6 +72,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				6F1349232F8256A0008CABCD /* Ticket */,
+				6F1349752F82E1DF008CABCD /* PowerballHTML */,
 			);
 			name = Ticket;
 			packageProductDependencies = (
