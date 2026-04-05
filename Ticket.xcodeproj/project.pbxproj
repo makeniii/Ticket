@@ -11,7 +11,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		6F1349072F825619008CABCD /* Ticket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = Ticket.app; path = "/Users/adamrabiya/XCode/Ticket/build/Debug-iphoneos/Ticket.app"; sourceTree = "<absolute>"; };
+		6F13497C2F82E2F1008CABCD /* Ticket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ticket.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +44,7 @@
 			children = (
 				6F13496E2F82E1D5008CABCD /* Resources */,
 				6F1349232F8256A0008CABCD /* Ticket */,
+				6F13497C2F82E2F1008CABCD /* Ticket.app */,
 			);
 			sourceTree = "<group>";
 		};
@@ -79,7 +80,7 @@
 				6F1349352F8256D7008CABCD /* SwiftSoup */,
 			);
 			productName = Ticket;
-			productReference = 6F1349072F825619008CABCD /* Ticket.app */;
+			productReference = 6F13497C2F82E2F1008CABCD /* Ticket.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -266,6 +267,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GYBP5UKZ39;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -297,6 +299,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GYBP5UKZ39;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

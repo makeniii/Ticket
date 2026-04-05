@@ -36,7 +36,6 @@ struct Powerball {
         }
         let everyXWeeks = 1.0 / frequncy
         let value = String(format: "%.1f", everyXWeeks)
-        print(value)
         return value
     }
     
